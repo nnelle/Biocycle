@@ -1,0 +1,138 @@
+name: biocycle
+description: "A new Flutter project."
+# The following line prevents the package from being accidentally published to
+# pub.dev using `flutter pub publish`. This is preferred for private packages.
+publish_to: 'none' # Remove this line if you wish to publish to pub.dev
+
+# The following defines the version and build number for your application.
+# A version number is three numbers separated by dots, like 1.2.43
+# followed by an optional build number separated by a +.
+# Both the version and the builder number may be overridden in flutter
+# build by specifying --build-name and --build-number, respectively.
+# In Android, build-name is used as versionName while build-number used as versionCode.
+# Read more about Android versioning at https://developer.android.com/studio/publish/versioning
+# In iOS, build-name is used as CFBundleShortVersionString while build-number is used as CFBundleVersion.
+# Read more about iOS versioning at
+# https://developer.apple.com/library/archive/documentation/General/Reference/InfoPlistKeyReference/Articles/CoreFoundationKeys.html
+# In Windows, build-name is used as the major, minor, and patch parts
+# of the product and file versions while build-number is used as the build suffix.
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.3.4 <4.0.0'
+
+# Dependencies specify other packages that your package needs in order to work.
+# To automatically upgrade your package dependencies to the latest versions
+# consider running `flutter pub upgrade --major-versions`. Alternatively,
+# dependencies can be manually updated by changing the version numbers below to
+# the latest version available on pub.dev. To see which dependencies have newer
+# versions available, run `flutter pub outdated`.
+dependencies:
+  flutter:
+    sdk: flutter
+  chewie: ^1.0.0
+  video_player: ^2.1.14
+  logger: ^2.2.0
+  audioplayers: ^6.0.0
+
+
+  # The following adds the Cupertino Icons font to your application.
+  # Use with the CupertinoIcons class for iOS style icons.
+  cupertino_icons: ^1.0.6
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  # The "flutter_lints" package below contains a set of recommended lints to
+  # encourage good coding practices. The lint set provided by the package is
+  # activated in the `analysis_options.yaml` file located at the root of your
+  # package. See that file for information about deactivating specific lint
+  # rules and activating additional ones.
+  flutter_lints: ^4.0.0
+
+# For information on the generic Dart part of this file, see the
+# following page: https://dart.dev/tools/pub/pubspec
+
+# The following section is specific to Flutter packages.
+flutter:
+
+  # The following line ensures that the Material Icons font is
+  # included with your application, so that you can use the icons in
+  # the material Icons class.
+  uses-material-design: true
+
+  # To add assets to your application, add an assets section, like this:
+  assets:
+    - images/quiz.webp
+    - images/button1.png
+    - images/button2.0.png
+    - images/button3.0.png
+    - images/button4.png
+    - images/menu.jpg
+    - images/home1.jpg
+    - images/titletag9.jpg
+    - images/titlegat7.jpg
+    - images/titletag6.jpg
+    - images/backimage1.jpg
+    - images/backimage2.jpg
+    - images/backimage3.jpg
+    - images/backimage4.jpg
+    - images/backimage5.jpg
+    - images/backimage0.jpg
+    - images/backimage7.jpg
+    - images/backimage6.jpg
+    - images/backimage8.jpg
+    - images/backimage9.jpg
+    - images/backimage10.jpg
+    - images/backimage11.jpg
+    - images/backimage12.jpg
+    - images/backimage13.jpg
+    - images/backimage14.jpg
+    - images/backimage15.jpg
+    - images/back1.jpg
+    - images/back2.jpg
+    - images/back3.jpg
+    - images/back4.jpg
+    - images/back5.jpg
+    - images/back6.jpg
+    - images/back7.jpg
+    - images/backimage07.jpg
+    - images/back8.jpg
+    - images/back9.jpg
+    - images/back10.jpg
+    - images/quiz5.jpg
+    - images/quiz6.jpg
+    - images/home0.jpg
+    - images/mobileapp.mp4
+    - images/The-Krebs-Cycle-Explained-Aerobic-Respir_2.mp4
+    - images/Cellular.mp4
+    - images/Glycolysis-and-Exploding-Sugar-Demo-_1.mp4
+    - images/Electron.mp4
+    - images/game-music.mp3
+
+  # An image asset can refer to one or more resolution-specific "variants", see
+  # https://flutter.dev/assets-and-images/#resolution-aware
+
+  # For details regarding adding assets from package dependencies, see
+  # https://flutter.dev/assets-and-images/#from-packages
+
+  # To add custom fonts to your application, add a fonts section here,
+  # in this "flutter" section. Each entry in this list should have a
+  # "family" key with the font family name, and a "fonts" key with a
+  # list giving the asset and other descriptors for the font. For
+  # example:
+  fonts:
+    - family: Regular
+      fonts:
+        - asset: images/CFSecondSonPERSONAL-Regular.ttf
+  #       - asset: fonts/Schyler-Italic.ttf
+  #         style: italic
+  #   - family: Trajan Pro
+  #     fonts:
+  #       - asset: fonts/TrajanPro.ttf
+  #       - asset: fonts/TrajanPro_Bold.ttf
+  #         weight: 700
+  #
+  # For details regarding fonts from package dependencies,
+  # see https://flutter.dev/custom-fonts/#from-packages
